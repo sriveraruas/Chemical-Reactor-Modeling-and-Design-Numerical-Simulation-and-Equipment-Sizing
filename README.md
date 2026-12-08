@@ -18,7 +18,7 @@ Module 04 is the principal design study, extending the earlier packed-bed reacto
 ## Repository navigation
 
 | Module | Engineering focus |
-| --- | --- | --- |
+| --- | --- |
 | 01 | Kinetics and Mass Transfer | 
 | 02 | Reactor Sizing and Selection | 
 | 03 | Isothermal Packed-Bed Reactor | 
