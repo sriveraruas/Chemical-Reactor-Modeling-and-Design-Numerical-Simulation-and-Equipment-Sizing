@@ -17,13 +17,13 @@ Module 04 is the principal design study, extending the earlier packed-bed reacto
 
 ## Repository navigation
 
-| Module | Engineering focus | Documentation |
+| Module | Engineering focus |
 | --- | --- | --- |
-| 01 | Kinetics and Mass Transfer | [Study overview](02-kinetics-and-mass-transfer/README.md) |
-| 02 | Reactor Sizing and Selection | [Study overview](03-reactor-sizing-and-selection/README.md) |
-| 03 | Isothermal Packed-Bed Reactor | [Study overview](04-isothermal-packed-bed-reactor/README.md) |
-| 04 | Non-Isothermal Reactor Design | [Study overview](05-non-isothermal-reactor-design/README.md) |
-| 05 | Process Control and Safety | [Study overview](06-process-control-and-safety/README.md) |
+| 01 | Kinetics and Mass Transfer | 
+| 02 | Reactor Sizing and Selection | 
+| 03 | Isothermal Packed-Bed Reactor | 
+| 04 | Non-Isothermal Reactor Design |
+| 05 | Process Control and Safety |
 
 ## Computational competencies
 
