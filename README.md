@@ -13,17 +13,17 @@ The project examines how increasingly detailed mathematical models influence eng
 
 ## Featured study: Non-isothermal reactor design
 
-Module 5 is the principal design study, extending the earlier packed-bed reactor model to include coupled thermal effects and comparison of several reactor configurations. Module 6 complements this work through a separate dynamic CSTR control study.
+Module 04 is the principal design study, extending the earlier packed-bed reactor model to include coupled thermal effects and comparison of several reactor configurations. Module 05 complements this work through a separate dynamic CSTR control study.
 
 ## Repository navigation
 
 | Module | Engineering focus | Documentation |
 | --- | --- | --- |
-| 2 | Kinetics and Mass Transfer | [Study overview](02-kinetics-and-mass-transfer/README.md) |
-| 3 | Reactor Sizing and Selection | [Study overview](03-reactor-sizing-and-selection/README.md) |
-| 4 | Isothermal Packed-Bed Reactor | [Study overview](04-isothermal-packed-bed-reactor/README.md) |
-| 5 | Non-Isothermal Reactor Design | [Study overview](05-non-isothermal-reactor-design/README.md) |
-| 6 | Process Control and Safety | [Study overview](06-process-control-and-safety/README.md) |
+| 01 | Kinetics and Mass Transfer | [Study overview](02-kinetics-and-mass-transfer/README.md) |
+| 02 | Reactor Sizing and Selection | [Study overview](03-reactor-sizing-and-selection/README.md) |
+| 03 | Isothermal Packed-Bed Reactor | [Study overview](04-isothermal-packed-bed-reactor/README.md) |
+| 04 | Non-Isothermal Reactor Design | [Study overview](05-non-isothermal-reactor-design/README.md) |
+| 05 | Process Control and Safety | [Study overview](06-process-control-and-safety/README.md) |
 
 ## Computational competencies
 
@@ -45,7 +45,7 @@ This is a collaborative academic modeling project. Results are simulation-based 
 ## Contributors
 
 - Juan Andrés Aguiar García
-- Santiago Pérez Gélvez (modules 2–5)
+- Santiago Pérez Gélvez
 - Sebastián Rivera Rúa
 - David Alejandro Villegas Castaño
 
